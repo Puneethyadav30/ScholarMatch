@@ -1,0 +1,6 @@
+SCH101|Merit Scholarship|For high academic marks|80.0|500000.0|ALL|ALL|1|25000.0|31-12-2026
+SCH102|National Student Support|Financial support|75.0|300000.0|ALL|ALL|1|20000.0|15-01-2027
+SCH103|Need-Based Education Aid|For lower-income families|60.0|250000.0|ALL|ALL|1|15000.0|28-02-2027
+SCH104|Engineering Excellence Award|For engineering students|85.0|800000.0|ALL|B.Tech|2|30000.0|30-03-2027
+SCH105|Community Education Scholarship|Category-based support|65.0|400000.0|OBC|ALL|1|18000.0|30-04-2027
+SCH106|Future Leaders Scholarship|The Future Leaders Scholarship is a sample scholarship program designed to support talented and ambitious students pursuing higher education in technical fields.|80.0|400000.0|ALL|ALL|1|30000.0|31 March 2027

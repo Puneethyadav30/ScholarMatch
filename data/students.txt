@@ -1,0 +1,19 @@
+STU1001|Arun Kumar|arun.kumar@example.com|20|B.Tech|3|92.5|180000.0|General
+STU1002|Priya Sharma|priya.sharma@example.com|19|B.Tech|2|88.0|240000.0|OBC
+STU1003|Rahul Das|rahul.das@example.com|21|B.Tech|4|76.5|320000.0|SC
+STU1004|Sneha Reddy|sneha.reddy@example.com|20|B.Sc|3|85.0|150000.0|General
+STU1005|Karthik Raj|karthik.raj@example.com|19|B.Tech|2|68.0|210000.0|OBC
+STU1006|Meena Iyer|meena.iyer@example.com|21|BCA|3|91.0|450000.0|General
+STU1007|Vijay Nair|vijay.nair@example.com|22|B.Tech|4|82.0|280000.0|EWS
+STU1008|Divya Singh|divya.singh@example.com|20|B.Sc|2|73.5|190000.0|SC
+STU1009|Sanjay Patel|sanjay.patel@example.com|19|B.Tech|2|95.0|600000.0|General
+STU1010|Ananya Bose|ananya.bose@example.com|21|BCA|3|79.0|230000.0|OBC
+STU1011|Mohammed Ali|mohammed.ali@example.com|20|B.Tech|3|87.5|175000.0|Other
+STU1012|Lakshmi Menon|lakshmi.menon@example.com|22|B.Sc|4|66.0|125000.0|EWS
+STU1013|Rohan Gupta|rohan.gupta@example.com|19|B.Tech|2|81.5|390000.0|General
+STU1014|Pooja Verma|pooja.verma@example.com|20|BCA|3|89.0|260000.0|SC
+STU1015|Nithin Thomas|nithin.thomas@example.com|21|B.Tech|4|72.0|220000.0|OBC
+STU1016|Divya|divya.k12@gmail.com|20|B.Tech CSE|3|88.0|140000.0|OBC
+STU1017|Varshith|varshith12@gmail.com|20|B.E CSE(DS)|3|79.0|1200000.0|OBC
+STU1018|PUNEETH|puneeth678gc@gmail.com|20|B.E CSE|3|79.0|50000.0|OBC
+STU1019|Aftaf|aftaf@gmail.com|26|B.Com|2|100.0|0.0|OBC
